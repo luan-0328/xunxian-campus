@@ -39,12 +39,14 @@ nav{max-width:94vw}
 <script>(async()=>{
  const status=document.getElementById('status'),rescue=document.getElementById('rescue');
  const origin=new URL('../',location.href).href;
- const nodes=['cdn','testingcf','gcore','fastly','quantil'];
+ const nodes=['testingcf','gcore','fastly','quantil','cdn'];
  const bases=nodes.map(n=>'https://'+n+'.jsdelivr.net/gh/luan-0328/xunxian-campus@801025d/');
+ const saved=(()=>{try{return localStorage.getItem('campusFastRoute')||''}catch{return ''}})();
+ const candidates=[...new Set([saved,...bases].filter(b=>b&&(b===origin||bases.includes(b))))];
  const controllers=[];
  async function probe(base){
-  const ctrl=new AbortController();controllers.push(ctrl);if(base===origin)await new Promise(resolve=>setTimeout(resolve,650));
-  const timeout=setTimeout(()=>ctrl.abort(),4500);
+  const ctrl=new AbortController();controllers.push(ctrl);if(base===origin)await new Promise(resolve=>setTimeout(resolve,700));
+  const timeout=setTimeout(()=>ctrl.abort(),5000);
   try{
    const r=await fetch(base+'nav.json',{signal:ctrl.signal});
    if(!r.ok)throw Error();
@@ -54,13 +56,14 @@ nav{max-width:94vw}
   }finally{clearTimeout(timeout)}
  }
  try{
-  const picked=await Promise.any([...bases,origin].map(probe));
+  const picked=await Promise.any([...candidates,origin].map(probe));
   controllers.forEach(ctrl=>ctrl.abort());
-  const routes=[...new Set([picked.base,origin,...bases])];
+  try{localStorage.setItem('campusFastRoute',picked.base)}catch{}
+  const routes=[...new Set([picked.base,...bases,origin])];
   window.campusRoute={routes,navData:picked.nav};
   status.textContent='正在准备三维校园…';
   const fallback=setTimeout(()=>rescue.hidden=false,14000);
-  const scripts=routes.slice(0,3).map(base=>base.replace('@801025d/','@705f056/')+'go/app.js');
+  const scripts=routes.map(base=>base.replace('@801025d/','@705f056/')+'go/app.js');
   for(const url of scripts){
    try{
     const script=document.createElement('script');

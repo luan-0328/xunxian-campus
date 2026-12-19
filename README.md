@@ -2,7 +2,7 @@
 
 [自动选线进入校园](https://luan-0328.github.io/xunxian-campus/go/) · [打开三维校园](https://luan-0328.github.io/xunxian-campus/)
 
-建议分享自动选线入口。页面会用导航文件测试五条 jsDelivr 线路和原站，采用先返回有效数据的线路。模型遇到断流或下载不完整时会自动重试其他线路。
+建议分享自动选线入口。页面会用导航文件测试五条 jsDelivr 线路和原站，采用先返回有效数据的线路。模型遇到断流或下载不完整时会自动重试其他线路。选中的线路会记在浏览器里，下次优先探测；JS、模型等大文件优先走 CDN，原站只作为最后的兜底。
 
 - 线路选择页：https://luan-0328.github.io/xunxian-campus/mirror/
 - TestingCF：https://luan-0328.github.io/xunxian-campus/fast/
