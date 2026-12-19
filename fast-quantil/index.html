@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN"><head><base href="https://quantil.jsdelivr.net/gh/luan-0328/xunxian-campus@main/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e4eef1"><title>重返浚县一中 · 校园漫游</title><link rel="stylesheet" href="./style.css?v=8"><link rel="icon" href="./gate.svg"></head>
+<html lang="zh-CN"><head><base href="https://quantil.jsdelivr.net/gh/luan-0328/xunxian-campus@main/"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e4eef1"><title>重返浚县一中 · 校园漫游</title><link rel="stylesheet" href="./style.css?v=12"><link rel="icon" href="./gate.svg"></head>
 <body>
 <main id="stage" aria-label="校园三维场景"></main>
 <header><img src="./gate.svg" alt=""><div><h1>浚县第一中学</h1><small>八一路校区　·　个人复原作品</small></div></header>
@@ -8,9 +8,10 @@
 <button id="walk" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m6 21 4-6 2-7-4 2-2 4m6-6 4 5 4 1m-9 0 4 3 1 5"/></svg>人物漫游</button>
 <button id="tour" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></svg><span>航拍</span></button>
 </div>
+<section id="actions"><button id="enter" hidden></button><button id="classroom" hidden></button><button id="perspective" hidden>第一人称</button><button id="face" title="查看人物正面">正面</button></section>
 <aside><button id="home" title="回到当前位置的初始视角" aria-label="重置视角"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.4 7M4 4v6h6"/></svg></button><button id="zoomIn" aria-label="放大">＋</button><button id="zoomOut" aria-label="缩小">−</button><button id="help" title="操作说明" aria-label="操作说明">?</button></aside>
 <div id="stick"><i></i></div>
 <footer><p id="tip"></p><nav aria-label="校园地点"></nav></footer>
 <section id="load"><img src="./gate.svg" alt=""><strong>走进浚县一中</strong><progress max="100" value="0"></progress><span id="status">正在载入校园</span></section>
-<dialog><button id="dismiss" aria-label="关闭">×</button><h2>校园漫游</h2><p><b>航拍</b>　自动游览八个机位，点击暂停或拖动画面即可接管视角。</p><p><b>鸟瞰</b>　拖动旋转，滚轮缩放，右键平移。手机用双指缩放和平移。</p><p><b>人物漫游</b>　用 WASD 或方向键行走，按住 Shift 跑步。拖动转向，滚轮调节跟随距离。手机用左下角摇杆行走，拖动画面转向。</p><p>点击底部地名可直接前往。按 Esc 返回鸟瞰。</p><small>依据校园平面图与实拍照片制作的个人作品。仅供室外漫游，部分建筑外观、尺寸和位置为估算。校外街区为示意。</small></dialog>
-<script src="./app.js?v=8" defer></script></body></html>
+<dialog><button id="dismiss" aria-label="关闭">×</button><h2>校园漫游</h2><p><b>航拍</b>　自动游览八个机位，点击暂停或拖动画面即可接管视角。</p><p><b>鸟瞰</b>　拖动旋转，滚轮缩放，右键平移。手机用双指缩放和平移。</p><p><b>人物漫游</b>　用 WASD 或方向键行走，按住 Shift 跑步。拖动转向，滚轮调节跟随距离。手机用左下角摇杆行走，拖动画面转向。</p><p><b>室内</b>　选择教学楼、体育馆或思源餐厅，点击进入。步行靠近入口也可按 E 进出。教学楼可切换教室和走廊。按 V 切换视角，按 Esc 离开室内或返回鸟瞰。</p><small>依据校园平面图与实拍照片制作的个人作品。部分建筑外观、尺寸和位置为估算。校外街区为示意。</small></dialog>
+<script src="./app.js?v=12" defer></script></body></html>

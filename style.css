@@ -8,3 +8,15 @@ body.tour main:after{content:'';position:absolute;inset:65% 0 0;background:linea
 @media(max-width:420px){.modes button{padding:0 7px}header img{display:none}header{height:45px}h1{font-size:15px}}
 @media(max-width:350px){.modes button{padding:0 5px}h1{font-size:13px}}
 @media(min-width:900px){footer{width:max-content}}
+
+[hidden],body:not(.walk) #face,body.tour #actions{display:none!important}
+#actions{position:fixed;top:99px;right:30px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:90vw;pointer-events:none}
+#actions button{background:#fffffff2;box-shadow:0 3px 16px #102a3922;pointer-events:auto}
+#actions #enter{background:#12495a;color:white}
+#actions #enter:before{content:'↳';font-size:18px}
+#actions button:hover{background:#dfeeed}
+#actions #enter:hover{background:#1b6576}
+#actions #enter:disabled{opacity:.7}
+nav{max-width:94vw}
+@media(max-width:760px),(pointer:coarse){#actions{right:12px;top:70px;gap:4px;max-width:96vw}#actions button{font-size:12px;height:36px;padding:0 9px}#actions #enter:before{display:none}}
+@media(max-height:500px){#actions{top:66px}body.walk #stick{bottom:68px;left:14px}footer{bottom:7px}#tip{display:none}aside{top:58%}}
