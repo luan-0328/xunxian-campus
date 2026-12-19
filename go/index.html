@@ -40,7 +40,7 @@ nav{max-width:94vw}
  const status=document.getElementById('status'),rescue=document.getElementById('rescue');
  const origin=new URL('../',location.href).href;
  const nodes=['testingcf','gcore','fastly','quantil','cdn'];
- const bases=nodes.map(n=>'https://'+n+'.jsdelivr.net/gh/luan-0328/xunxian-campus@801025d/');
+ const bases=nodes.map(n=>'https://'+n+'.jsdelivr.net/gh/luan-0328/xunxian-campus@160aff63ecf1/');
  const saved=(()=>{try{return localStorage.getItem('campusFastRoute')||''}catch{return ''}})();
  const candidates=[...new Set([saved,...bases].filter(b=>b&&(b===origin||bases.includes(b))))];
  const controllers=[];
@@ -48,7 +48,7 @@ nav{max-width:94vw}
   const ctrl=new AbortController();controllers.push(ctrl);if(base===origin)await new Promise(resolve=>setTimeout(resolve,700));
   const timeout=setTimeout(()=>ctrl.abort(),5000);
   try{
-   const r=await fetch(base+'nav.json',{signal:ctrl.signal});
+   const r=await fetch(base+'nav.json?v=13',{signal:ctrl.signal});
    if(!r.ok)throw Error();
    const nav=await r.json();
    if(!nav.trees?.length||!nav.water?.length||!nav.buildings?.length)throw Error();
@@ -63,14 +63,14 @@ nav{max-width:94vw}
   window.campusRoute={routes,navData:picked.nav};
   status.textContent='正在准备三维校园…';
   const fallback=setTimeout(()=>rescue.hidden=false,14000);
-  const scripts=routes.map(base=>base.replace('@801025d/','@705f056/')+'go/app.js');
+  const scripts=routes.map(base=>base+'go/app.js?v=13');
   for(const url of scripts){
    try{
     const script=document.createElement('script');
     const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),8500);
     let data;
     try{
-     const response=await fetch(url,{integrity:'sha384-un+TYYil9CF4fiqA+7E/nQP/HOn0ePEmhrDbIJ/bM+MaLU5Ar4dGjXMzt0qchfl9',signal:ctrl.signal});
+     const response=await fetch(url,{integrity:'sha384-nhN5VeYHdyk7P8JMx0bhPTwrE8N5FRjfl0Xa5JSKDIsinImvSavAc1mz3wBA05br',signal:ctrl.signal});
      if(!response.ok)throw Error();
      data=await response.arrayBuffer();
     }finally{clearTimeout(timer)}
