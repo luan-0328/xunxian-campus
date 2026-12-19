@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,viewport-fit=cover"><meta name="theme-color" content="#e4eef1"><title>重返浚县一中 · 校园漫游</title><style>*{box-sizing:border-box}body{margin:0;color:#123743;font-family:"Microsoft YaHei",system-ui,sans-serif;background:#dae7e9;overflow:hidden}main,canvas,#load{position:fixed;inset:0;width:100%;height:100%;touch-action:none}canvas{outline:0}header,.modes,aside,footer,#stick{position:fixed;user-select:none}header{display:flex;align-items:center;gap:14px;left:30px;top:26px;pointer-events:none;background:#ffffffed;padding:11px 19px 11px 12px;border-radius:17px;box-shadow:0 4px 22px #15333912}header img{width:46px}h1{font:700 23px/1.25 STKaiti,KaiTi,serif;letter-spacing:.07em;margin:0 0 3px}small{font-size:11px;color:#47636b}button{font:inherit;font-size:14px;white-space:nowrap;font-weight:600;cursor:pointer;border:0;background:none;color:inherit;display:flex;align-items:center;justify-content:center;gap:7px;border-radius:11px;padding:0 15px;height:42px;transition:background .15s}button:hover{background:#e0edec}button[aria-pressed=true]{color:white;background:#143f4c}button:focus-visible{outline:3px solid #e79852}svg{width:19px;height:19px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.modes,nav,aside{display:flex;gap:3px;background:#fffffff5;padding:5px;border-radius:16px;box-shadow:0 6px 25px #03273720}.modes{top:26px;right:30px}aside{right:30px;top:46%;transform:translateY(-50%);flex-direction:column}aside button{font-size:21px;font-weight:400;width:40px;padding:0}footer{bottom:max(26px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);max-width:94vw;text-align:center;pointer-events:none}nav{overflow:auto;scrollbar-width:none;pointer-events:auto}#tip{margin:0 auto 11px;color:#fff;font-size:12px;background:#0c283bbb;border-radius:9px;padding:6px 12px;width:max-content;max-width:90vw}#stick{display:none;bottom:145px;left:30px;width:110px;height:110px;border-radius:50%;background:#092e4260;border:2px solid #fffa;touch-action:none}#stick i{position:absolute;inset:30px;border-radius:50%;background:#fffffff0;box-shadow:0 3px 15px #15333970}#load{background:#edf5f6;display:flex;align-items:center;justify-content:center;flex-direction:column;gap:20px;font-size:14px}#load img{width:70px}#load strong{font:700 30px KaiTi,serif}progress{accent-color:#143f4c;width:210px;height:8px}dialog{max-width:min(90vw,420px);padding:24px 28px 32px;border:0;border-radius:20px;color:inherit;line-height:1.75;font-size:14px}dialog::backdrop{background:#102a3977}dialog small{font-size:12px}dialog h2{margin:0}#dismiss{float:right;font-size:24px}
+@media(pointer:coarse),(max-width:760px){body.walk #stick{display:block}header{top:14px;left:12px;gap:7px;padding:8px}header img{width:30px}h1{font-size:16px;margin:0}header small{display:none}.modes{top:14px;right:12px;padding:3px;gap:0}.modes button{height:39px;font-size:13px;padding:0 9px}.modes svg{display:none}aside{right:12px;padding:3px}aside button{width:35px;height:37px}footer{width:94vw}nav button{padding:0 12px;font-size:13px}#tip{font-size:11px}}
+@media(max-width:350px){header img{display:none}header{height:45px}.modes button{padding:0 7px}}
+body.tour aside,body.tour nav{display:none}
+body.tour #tip{background:none;font:600 28px KaiTi,serif;text-shadow:0 2px 8px #102128;letter-spacing:.12em}
+body.tour footer{left:auto;right:4%;transform:none;width:auto}
+body.tour main:after{content:'';position:absolute;inset:65% 0 0;background:linear-gradient(transparent,#10242f66);pointer-events:none}
+@media(max-width:420px){.modes button{padding:0 7px}header img{display:none}header{height:45px}h1{font-size:15px}}
+@media(max-width:350px){.modes button{padding:0 5px}h1{font-size:13px}}
+@media(min-width:900px){footer{width:max-content}}
+
+[hidden],body:not(.walk) #face,body.tour #actions{display:none!important}
+#actions{position:fixed;top:99px;right:30px;display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end;max-width:90vw;pointer-events:none}
+#actions button{background:#fffffff2;box-shadow:0 3px 16px #102a3922;pointer-events:auto}
+#actions #enter{background:#12495a;color:white}
+#actions #enter:before{content:'↳';font-size:18px}
+#actions button:hover{background:#dfeeed}
+#actions #enter:hover{background:#1b6576}
+#actions #enter:disabled{opacity:.7}
+nav{max-width:94vw}
+@media(max-width:760px),(pointer:coarse){#actions{right:12px;top:70px;gap:4px;max-width:96vw}#actions button{font-size:12px;height:36px;padding:0 9px}#actions #enter:before{display:none}}
+@media(max-height:500px){#actions{top:66px}body.walk #stick{bottom:68px;left:14px}footer{bottom:7px}#tip{display:none}aside{top:58%}}
+#rescue{color:#12495a}</style><link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9IiMxNDNmNGMiLz48cGF0aCBmaWxsPSIjZmZmOWU2IiBkPSJNNyAxN2g0MnYzSDd6bTEgNWg0MHYxN2gtNFYyNUgxMnYxNEg4em04IDVoM3YxMmgtM3ptMjEgMGgzdjEyaC0zek02IDQxaDQ0djJINnoiLz48cGF0aCBmaWxsPSIjZWZhYjcyIiBkPSJNMTkgMTFoMTh2NEgxOXptMyAxNmgxMnYySDIyeiIvPjwvc3ZnPg0K"></head>
+<body>
+<main id="stage" aria-label="校园三维场景"></main>
+<header><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9IiMxNDNmNGMiLz48cGF0aCBmaWxsPSIjZmZmOWU2IiBkPSJNNyAxN2g0MnYzSDd6bTEgNWg0MHYxN2gtNFYyNUgxMnYxNEg4em04IDVoM3YxMmgtM3ptMjEgMGgzdjEyaC0zek02IDQxaDQ0djJINnoiLz48cGF0aCBmaWxsPSIjZWZhYjcyIiBkPSJNMTkgMTFoMTh2NEgxOXptMyAxNmgxMnYySDIyeiIvPjwvc3ZnPg0K" alt=""><div><h1>浚县第一中学</h1><small>八一路校区　·　个人复原作品</small></div></header>
+<div class="modes" role="group" aria-label="浏览模式">
+<button id="air" aria-pressed="true"><svg viewBox="0 0 24 24"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>鸟瞰</button>
+<button id="walk" aria-pressed="false"><svg viewBox="0 0 24 24"><circle cx="14" cy="4" r="2"/><path d="m6 21 4-6 2-7-4 2-2 4m6-6 4 5 4 1m-9 0 4 3 1 5"/></svg>人物漫游</button>
+<button id="tour" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M6 4l13 8-13 8z"/></svg><span>航拍</span></button>
+</div>
+<section id="actions"><button id="enter" hidden></button><button id="classroom" hidden></button><button id="perspective" hidden>第一人称</button><button id="face" title="查看人物正面">正面</button></section>
+<aside><button id="home" title="回到当前位置的初始视角" aria-label="重置视角"><svg viewBox="0 0 24 24"><path d="M4 10a8 8 0 1 1 1.4 7M4 4v6h6"/></svg></button><button id="zoomIn" aria-label="放大">＋</button><button id="zoomOut" aria-label="缩小">−</button><button id="help" title="操作说明" aria-label="操作说明">?</button></aside>
+<div id="stick"><i></i></div>
+<footer><p id="tip"></p><nav aria-label="校园地点"></nav></footer>
+<section id="load"><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1NiA1NiI+PHJlY3Qgd2lkdGg9IjU2IiBoZWlnaHQ9IjU2IiByeD0iMTQiIGZpbGw9IiMxNDNmNGMiLz48cGF0aCBmaWxsPSIjZmZmOWU2IiBkPSJNNyAxN2g0MnYzSDd6bTEgNWg0MHYxN2gtNFYyNUgxMnYxNEg4em04IDVoM3YxMmgtM3ptMjEgMGgzdjEyaC0zek02IDQxaDQ0djJINnoiLz48cGF0aCBmaWxsPSIjZWZhYjcyIiBkPSJNMTkgMTFoMTh2NEgxOXptMyAxNmgxMnYySDIyeiIvPjwvc3ZnPg0K" alt=""><strong>走进浚县一中</strong><progress max="100" value="0"></progress><span id="status">正在选择线路…</span><a id="rescue" hidden href="../mirror/">选择其他线路</a></section>
+<dialog><button id="dismiss" aria-label="关闭">×</button><h2>校园漫游</h2><p><b>航拍</b>　自动游览八个机位，点击暂停或拖动画面即可接管视角。</p><p><b>鸟瞰</b>　拖动旋转，滚轮缩放，右键平移。手机用双指缩放和平移。</p><p><b>人物漫游</b>　用 WASD 或方向键行走，按住 Shift 跑步。拖动转向，滚轮调节跟随距离。手机用左下角摇杆行走，拖动画面转向。</p><p><b>室内</b>　选择教学楼、体育馆或思源餐厅，点击进入。步行靠近入口也可按 E 进出。教学楼可切换教室和走廊。按 V 切换视角，按 Esc 离开室内或返回鸟瞰。</p><small>依据校园平面图与实拍照片制作的个人作品。部分建筑外观、尺寸和位置为估算。校外街区为示意。</small></dialog>
+<script>(async()=>{
+ const status=document.getElementById('status'),rescue=document.getElementById('rescue');
+ const origin=new URL('../',location.href).href;
+ const nodes=['cdn','testingcf','gcore','fastly','quantil'];
+ const bases=nodes.map(n=>'https://'+n+'.jsdelivr.net/gh/luan-0328/xunxian-campus@801025d/');
+ const controllers=[];
+ async function probe(base){
+  const ctrl=new AbortController();controllers.push(ctrl);if(base===origin)await new Promise(resolve=>setTimeout(resolve,650));
+  const timeout=setTimeout(()=>ctrl.abort(),4500);
+  try{
+   const r=await fetch(base+'nav.json',{signal:ctrl.signal});
+   if(!r.ok)throw Error();
+   const nav=await r.json();
+   if(!nav.trees?.length||!nav.water?.length||!nav.buildings?.length)throw Error();
+   return {base,nav};
+  }finally{clearTimeout(timeout)}
+ }
+ try{
+  const picked=await Promise.any([...bases,origin].map(probe));
+  controllers.forEach(ctrl=>ctrl.abort());
+  const routes=[...new Set([picked.base,origin,...bases])];
+  window.campusRoute={routes,navData:picked.nav};
+  status.textContent='正在准备三维校园…';
+  const fallback=setTimeout(()=>rescue.hidden=false,14000);
+  const scripts=routes.slice(0,3).map(base=>base.replace('@801025d/','@705f056/')+'go/app.js');
+  for(const url of scripts){
+   try{
+    const script=document.createElement('script');
+    const ctrl=new AbortController(),timer=setTimeout(()=>ctrl.abort(),8500);
+    let data;
+    try{
+     const response=await fetch(url,{integrity:'sha384-un+TYYil9CF4fiqA+7E/nQP/HOn0ePEmhrDbIJ/bM+MaLU5Ar4dGjXMzt0qchfl9',signal:ctrl.signal});
+     if(!response.ok)throw Error();
+     data=await response.arrayBuffer();
+    }finally{clearTimeout(timer)}
+    script.src=URL.createObjectURL(new Blob([data],{type:'application/javascript'}));
+    await new Promise((ok,fail)=>{script.onload=ok;script.onerror=fail;document.head.append(script)});
+    URL.revokeObjectURL(script.src);clearTimeout(fallback);return
+   }catch{}
+  }
+  throw Error();
+ }catch{status.textContent='暂时无法连接，试试其他线路';rescue.hidden=false}
+})();
+
+</script></body></html>

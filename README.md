@@ -1,8 +1,8 @@
 # 浚县第一中学 · 八一路校区漫游
 
-[打开三维校园](https://luan-0328.github.io/xunxian-campus/)
+[自动选线进入校园](https://luan-0328.github.io/xunxian-campus/go/) · [打开三维校园](https://luan-0328.github.io/xunxian-campus/)
 
-国内访问较慢时，可以试试 CDN 加速线路（内容相同，静态资源走 jsDelivr）：
+建议分享自动选线入口。页面会用导航文件测试五条 jsDelivr 线路和原站，采用先返回有效数据的线路。模型遇到断流或下载不完整时会自动重试其他线路。
 
 - 线路选择页：https://luan-0328.github.io/xunxian-campus/mirror/
 - TestingCF：https://luan-0328.github.io/xunxian-campus/fast/
@@ -10,7 +10,7 @@
 - Fastly：https://luan-0328.github.io/xunxian-campus/fast-fastly/
 - Quantil：https://luan-0328.github.io/xunxian-campus/fast-quantil/
 
-加速页的 HTML 仍来自 GitHub Pages（约 2 KB），样式、脚本、模型与导航数据由公共 CDN 提供；如果某个节点在你所在的网络不可用，换一条线路即可。更新站点后 CDN 可能有最多约 12 小时的缓存。
+入口 HTML 仍由 GitHub Pages 提供。手动线路和自动选线页的模型固定使用 801025d，自动选线脚本固定使用 705f056。后续更新时需要同步版本和校验值。
 
 个人校园复原作品。建筑外观、位置和尺寸有估算，校外街区为示意，并非学校官方网站或实地导航工具。
 

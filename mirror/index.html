@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>浚县一中校园漫游 · 高速线路</title>
 <style>body{margin:0;font-family:system-ui,"Microsoft YaHei",sans-serif;background:#e9f1f4;color:#16333c;display:flex;justify-content:center;align-items:center;min-height:100vh}.card{background:#fff;border-radius:20px;padding:30px 28px;max-width:560px;width:calc(100% - 40px);box-shadow:0 18px 50px rgba(18,52,64,.14)}h1{font-size:24px;margin:0 0 6px}p{line-height:1.7;color:#526a73;margin:8px 0 18px}a.line{display:flex;justify-content:space-between;align-items:center;text-decoration:none;color:#0f4657;background:#f1f7f8;border:1px solid #d6e6e6;border-radius:12px;padding:14px 16px;margin:10px 0;font-weight:700}a.line:hover{background:#e4f1f2}a.line small{font-weight:400;color:#688089}footer{font-size:12px;color:#83979c;margin-top:16px;line-height:1.7}</style></head>
-<body><div class="card"><h1>浚县第一中学 · 八一路校区</h1><p>主站打开较慢时，可以走下面的加速线路。三条线路内容相同，只是静态资源（JS 与校园模型）走不同的公共 CDN；若某条线路加载失败，换下一条即可。</p>
-<a class="line" href="./fast/">线路 A · TestingCF <small>推荐先试</small></a>
-<a class="line" href="./fast-gcore/">线路 B · Gcore <small>备用</small></a>
-<a class="line" href="./fast-fastly/">线路 C · Fastly <small>备用</small></a>
-<a class="line" href="./fast-quantil/">线路 D · Quantil <small>备用</small></a>
+<body><div class="card"><h1>浚县第一中学 · 八一路校区</h1><p>点击自动选线直接进入校园。如果加载不顺畅，也可以手动换一条线路。</p>
+<a class="line" style="background:#12495a;color:white" href="../go/">自动选线进入校园 <span>→</span></a>
+<a class="line" href="../fast/">线路 A · TestingCF <small>手动选择</small></a>
+<a class="line" href="../fast-gcore/">线路 B · Gcore <small>备用</small></a>
+<a class="line" href="../fast-fastly/">线路 C · Fastly <small>备用</small></a>
+<a class="line" href="../fast-quantil/">线路 D · Quantil <small>备用</small></a>
 <p style="margin-top:18px"><a href="../">← 返回原站（GitHub Pages）</a></p>
-<footer>说明：加速线路的 HTML 仍由 GitHub Pages 提供（约 2 KB），页面样式、脚本、模型与导航数据由 jsDelivr 镜像加载；依赖公共 CDN 的可用性。第一次加载后会被浏览器缓存。页面内容与原站一致。</footer>
-</div></body></html>
+<footer>入口由 GitHub Pages 提供。自动选线会测试 jsDelivr 节点和原站，模型下载失败时会尝试其他线路。加载速度取决于你所在的网络。</footer></div></body></html>
