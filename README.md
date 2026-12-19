@@ -2,6 +2,16 @@
 
 [打开三维校园](https://luan-0328.github.io/xunxian-campus/)
 
+国内访问较慢时，可以试试 CDN 加速线路（内容相同，静态资源走 jsDelivr）：
+
+- 线路选择页：https://luan-0328.github.io/xunxian-campus/mirror/
+- TestingCF：https://luan-0328.github.io/xunxian-campus/fast/
+- Gcore：https://luan-0328.github.io/xunxian-campus/fast-gcore/
+- Fastly：https://luan-0328.github.io/xunxian-campus/fast-fastly/
+- Quantil：https://luan-0328.github.io/xunxian-campus/fast-quantil/
+
+加速页的 HTML 仍来自 GitHub Pages（约 2 KB），样式、脚本、模型与导航数据由公共 CDN 提供；如果某个节点在你所在的网络不可用，换一条线路即可。更新站点后 CDN 可能有最多约 12 小时的缓存。
+
 个人校园复原作品。建筑外观、位置和尺寸有估算，校外街区为示意，仅供室外漫游，并非学校官方网站或实地导航工具。
 
 - 航拍模式会自动游览八个机位，可暂停、继续或拖动画面接管视角。大屏和手机均可使用。
